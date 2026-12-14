@@ -1,0 +1,13 @@
+.brand .seasonal-logo img{width:44px;height:44px;object-fit:contain;background:#fff;border-radius:11px;padding:3px}
+.shared-brand .seasonal-logo img,.driver-sidebar>div .seasonal-logo img{width:28px;height:28px;object-fit:contain;background:#fff;border-radius:4px}
+.admin-brand .seasonal-logo img,.admin-portal .seasonal-logo img{width:31px;height:31px;object-fit:contain;background:#fff;border-radius:4px}
+.dispatch-brand .seasonal-logo img{width:34px;height:34px;object-fit:contain;background:#fff;border-radius:3px}
+.dispatch-top-title .seasonal-logo img{width:30px;height:30px;object-fit:contain}
+.christmas-lights{background-image:radial-gradient(ellipse at top,#172033 0 29%,transparent 31%);background-size:100% 8px;background-repeat:no-repeat}
+.seasonal-logo>img{width:32px;height:32px;object-fit:contain}
+.brand .seasonal-logo img{width:44px;height:44px;object-fit:contain;background:#fff;border-radius:11px;padding:3px}
+.shared-brand .seasonal-logo img,.driver-sidebar>div .seasonal-logo img{width:28px;height:28px;object-fit:contain;background:#fff;border-radius:4px}
+.admin-brand .seasonal-logo img,.admin-portal .seasonal-logo img{width:31px;height:31px;object-fit:contain;background:#fff;border-radius:4px}
+.dispatch-brand .seasonal-logo img{width:34px;height:34px;object-fit:contain;background:#fff;border-radius:3px}
+.dispatch-top-title .seasonal-logo img{width:30px;height:30px;object-fit:contain}
+.login-loading-animation .seasonal-logo img{width:76px;height:76px;object-fit:contain;border-radius:18px;background:#fff;padding:7px;box-shadow:0 8px 24px rgba(237,23,77,.15);animation:loginLogoPulse 1.35s ease-in-out infinite}

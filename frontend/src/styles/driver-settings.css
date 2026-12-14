@@ -1,0 +1,159 @@
+.driver-settings-section > header {
+  margin-bottom: 18px;
+}
+
+.driver-settings-form {
+  display: grid;
+  gap: 14px;
+}
+
+.driver-settings-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.driver-settings-form label {
+  display: grid;
+  gap: 6px;
+  color: #475569;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.driver-settings-form input,
+.driver-settings-form select {
+  width: 100%;
+  min-width: 0;
+  height: 42px;
+  padding: 0 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #fff;
+  color: #17202b;
+  font: 13px Manrope, Arial, sans-serif;
+}
+
+.driver-settings-form input:focus,
+.driver-settings-form select:focus {
+  outline: 0;
+  border-color: #ed174d;
+  box-shadow: 0 0 0 3px #ed174d1d;
+}
+
+.driver-settings-form h3 {
+  margin: 8px 0 -10px;
+  color: #17202b;
+  font-size: 14px;
+}
+
+.driver-settings-password-hint {
+  margin: 0;
+  color: #64748b;
+  font-size: 11px;
+}
+
+.driver-settings-save {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 15px;
+  border: 0;
+  border-radius: 8px;
+  background: #ed174d;
+  color: #fff;
+  font: 800 12px Manrope, Arial, sans-serif;
+  cursor: pointer;
+}
+
+.driver-settings-save:disabled {
+  opacity: .65;
+  cursor: wait;
+}
+
+.driver-settings-feedback {
+  margin: 0 0 15px;
+  padding: 11px 13px;
+  border-radius: 8px;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.driver-settings-feedback.success {
+  background: #e7faf1;
+  color: #168d68;
+}
+
+.driver-settings-feedback.error {
+  background: #fff0f2;
+  color: #d14657;
+}
+
+.theme-dark .driver-settings-section h2,
+.theme-dark .driver-settings-form h3 {
+  color: #f1f5f9;
+}
+
+.theme-dark .driver-settings-form label {
+  color: #cbd5e1;
+}
+
+.theme-dark .driver-settings-form input,
+.theme-dark .driver-settings-form select {
+  border-color: #475569;
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+.theme-dark .driver-settings-password-hint {
+  color: #94a3b8;
+}
+
+@media (max-width: 760px) {
+  .driver-course-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 8px !important;
+    padding: 10px !important;
+  }
+
+  .driver-course-kpis > div {
+    min-width: 0;
+    padding: 9px !important;
+    border-radius: 8px !important;
+  }
+
+  .driver-course-kpis > div > span {
+    font-size: 9px !important;
+    line-height: 1.25;
+  }
+
+  .driver-course-kpis > div > strong {
+    font-size: 18px !important;
+    line-height: 1.2;
+    overflow-wrap: anywhere;
+  }
+
+  .driver-course-kpis > div:last-child > strong {
+    font-size: 14px !important;
+  }
+
+  .driver-course-kpis > div > small {
+    font-size: 9px;
+    line-height: 1.25;
+  }
+
+  .driver-settings-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .driver-settings-form label {
+    font-size: 11px;
+  }
+
+  .driver-settings-save {
+    width: 100%;
+    justify-content: center;
+  }
+}
